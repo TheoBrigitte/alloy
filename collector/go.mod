@@ -1078,7 +1078,7 @@ require (
 	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/oauth2 v0.38.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/telemetry v0.0.0-20261116191925-e77a43154acb // indirect
 	golang.org/x/term v0.48.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
@@ -1150,7 +1150,9 @@ replace github.com/prometheus-community/postgres_exporter => github.com/grafana/
 
 replace github.com/prometheus/mysqld_exporter => github.com/grafana/mysqld_exporter v0.0.0-20260319134024-e0461af8db16
 
-replace github.com/prometheus/node_exporter => github.com/grafana/node_exporter v0.18.1-grafana-r01.0.20261210213731-665eb29238e6
+replace github.com/prometheus/node_exporter => github.com/TheoBrigitte/node_exporter v0.17.0-rc.0.0.20270101150742-f22711aa131c
+
+replace github.com/prometheus/procfs => github.com/TheoBrigitte/procfs v0.0.0-20270101144632-08e7b011f73e
 
 replace github.com/prometheus-community/yet-another-cloudwatch-exporter => github.com/kgeckhart/yet-another-cloudwatch-exporter v0.64.1-0.20260629154816-440211eac126
 
