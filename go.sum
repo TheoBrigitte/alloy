@@ -1041,10 +1041,10 @@ github.com/Shopify/toxiproxy/v2 v2.5.0 h1:i4LPT+qrSlKNtQf5QliVjdP08GyAH8+BUIc9gT
 github.com/Shopify/toxiproxy/v2 v2.5.0/go.mod h1:yhM2epWtAmel9CB8r2+L+PCmhH6yH2pITaPAo7jxJl0=
 github.com/Showmax/go-fqdn v1.0.0 h1:0rG5IbmVliNT5O19Mfuvna9LL7zlHyRfsSvBPZmF9tM=
 github.com/Showmax/go-fqdn v1.0.0/go.mod h1:SfrFBzmDCtCGrnHhoDjuvFnKsWjEQX/Q9ARZvOrJAko=
-github.com/TheoBrigitte/node_exporter v0.17.0-rc.0.0.20270101150742-f22711aa131c h1:Vs1GdsKKGm+2gRndJZCOx4o+A1VXKeTVE9z05BQ3q4w=
-github.com/TheoBrigitte/node_exporter v0.17.0-rc.0.0.20270101150742-f22711aa131c/go.mod h1:bxJSFGFPMIRjh7pCk9uYNFVg84p9BbZEFENAg3OGhpc=
-github.com/TheoBrigitte/procfs v0.0.0-20270101144632-08e7b011f73e h1:rYk88bMCHufph6d+kOhe6+oKqa99/utpkR+dM3ftIKs=
-github.com/TheoBrigitte/procfs v0.0.0-20270101144632-08e7b011f73e/go.mod h1:vpRVPtcZltuKaibi3k792cJEhWq5hZnTDiz57RitsiI=
+github.com/TheoBrigitte/node_exporter v0.17.0-rc.0.0.20270101181309-94d70b719f12 h1:k29YQAB6ZJeHxyUQ7rOvfNoqowN/Y3W+R0+YU7FCo0E=
+github.com/TheoBrigitte/node_exporter v0.17.0-rc.0.0.20270101181309-94d70b719f12/go.mod h1:1cdMyTk9QsNqa1NLQjQsOHzjZ0n+4gmsRIGa/KFl5pQ=
+github.com/TheoBrigitte/procfs v0.0.0-20270101181051-6a262b78f6e5 h1:mZVg83OV5WGdarJufVTGzEyo4n78kmw4hYe1oIXuK1w=
+github.com/TheoBrigitte/procfs v0.0.0-20270101181051-6a262b78f6e5/go.mod h1:vpRVPtcZltuKaibi3k792cJEhWq5hZnTDiz57RitsiI=
 github.com/TritonDataCenter/triton-go/v2 v2.0.0-pre4 h1:T3+SYYNi2jfOxI2kNDb0avhDbw5JFn7jo/JTEs9PPYU=
 github.com/TritonDataCenter/triton-go/v2 v2.0.0-pre4/go.mod h1:eoRvzldbXhxXEFOv0WP8hCfNYRRuRcQV+QNlT8EB8yY=
 github.com/UNO-SOFT/zlog v0.8.1 h1:TEFkGJHtUfTRgMkLZiAjLSHALjwSBdw6/zByMC5GJt4=
