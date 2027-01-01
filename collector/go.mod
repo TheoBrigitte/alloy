@@ -1150,9 +1150,9 @@ replace github.com/prometheus-community/postgres_exporter => github.com/grafana/
 
 replace github.com/prometheus/mysqld_exporter => github.com/grafana/mysqld_exporter v0.0.0-20260319134024-e0461af8db16
 
-replace github.com/prometheus/node_exporter => github.com/TheoBrigitte/node_exporter v0.17.0-rc.0.0.20270101150742-f22711aa131c
+replace github.com/prometheus/node_exporter => github.com/TheoBrigitte/node_exporter v0.17.0-rc.0.0.20270101181309-94d70b719f12
 
-replace github.com/prometheus/procfs => github.com/TheoBrigitte/procfs v0.0.0-20270101144632-08e7b011f73e
+replace github.com/prometheus/procfs => github.com/TheoBrigitte/procfs v0.0.0-20270101181051-6a262b78f6e5
 
 replace github.com/prometheus-community/yet-another-cloudwatch-exporter => github.com/kgeckhart/yet-another-cloudwatch-exporter v0.64.1-0.20260629154816-440211eac126
 
