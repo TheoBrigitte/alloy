@@ -1173,10 +1173,10 @@ replace github.com/prometheus-community/postgres_exporter => github.com/grafana/
 replace github.com/prometheus/mysqld_exporter => github.com/grafana/mysqld_exporter v0.0.0-20260319134024-e0461af8db16
 
 // TODO: replace node_exporter with custom fork for multi usage. https://github.com/prometheus/node_exporter/pull/2812 (auto-synced from collector/builder-config.yaml)
-replace github.com/prometheus/node_exporter => github.com/TheoBrigitte/node_exporter v0.17.0-rc.0.0.20270101150742-f22711aa131c
+replace github.com/prometheus/node_exporter => github.com/TheoBrigitte/node_exporter v0.17.0-rc.0.0.20270101181309-94d70b719f12
 
 // TODO: remove once a procfs release contains the mdraid health values. (auto-synced from collector/builder-config.yaml)
-replace github.com/prometheus/procfs => github.com/TheoBrigitte/procfs v0.0.0-20270101144632-08e7b011f73e
+replace github.com/prometheus/procfs => github.com/TheoBrigitte/procfs v0.0.0-20270101181051-6a262b78f6e5
 
 // TODO - tracks kgeckhart/yet-another-cloudwatch-exporter fix-name-validation-global; stops YACE mutating the process-global metric-name validation scheme. Remove once merged upstream. (auto-synced from collector/builder-config.yaml)
 replace github.com/prometheus-community/yet-another-cloudwatch-exporter => github.com/kgeckhart/yet-another-cloudwatch-exporter v0.64.1-0.20260629154816-440211eac126
